@@ -23,4 +23,7 @@ Alternatively, you can do this process by using an Unreal Engine container if th
 `cd UnrealEngine/`
 `./Setup.sh`
 
-This will take a while. Unreal pulls dependencies and everything that could be needed. The next step is to actually build the applications that are needed. Beware that at this point, you might not actually have controll over how many cores are being used.
+This will take a while. Unreal pulls dependencies and everything that could be needed. The next step is to actually build the applications that are needed. Beware that at this point, you might not actually have control over how many cores are being used. In the folder `Engine/Saved/UnrealBuildTool/` there are two xml files: `BuildConfiguration.xml` and `BuildConfiguration.Schema.xml`.
+
+This is where you can, with the `MaxParallelActions` tag, restrict the amount of concurrent operations taken by UE. This is especially important on login nodes, for example, where you are restricted as a user w.r.t. the amount of cores you can use. This prevents UE from trying to spawn more processes (because logical cores are detectable still) than are allocated to you.
+
