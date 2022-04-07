@@ -25,7 +25,9 @@ I usually do a slightly stricter version of the shallow clone as it helps reduce
 Alternatively, you can do this process by using an Unreal Engine container if that is possible on your platform and workflow (https://unrealcontainers.com/).
 
 `cd UnrealEngine/`
+
 `./Setup.sh`
+
 `./GenerateProjectFiles.sh`
 
 This will take a while. Unreal pulls dependencies and everything that could be needed. The next step is to actually build the applications that are needed. Beware that at this point, you might not actually have control over how many cores are being used. In the folder `Engine/Saved/UnrealBuildTool/` there are two xml files: `BuildConfiguration.xml` and `BuildConfiguration.Schema.xml`.
