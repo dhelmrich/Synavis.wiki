@@ -1,4 +1,4 @@
-# How to setup Unreal Engine on a Compute Cluster (in progress)
+# How to setup Unreal Engine on a Compute Cluster
 
 We are focussing this introduction on the Jülich Supercomputing Cluster JURECA or JUWELS, but theoretically this should work on other similarly built supercomputers.
 
