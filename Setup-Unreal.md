@@ -26,8 +26,26 @@ Alternatively, you can do this process by using an Unreal Engine container if th
 
 `cd UnrealEngine/`
 `./Setup.sh`
+`./GenerateProjectFiles.sh`
 
 This will take a while. Unreal pulls dependencies and everything that could be needed. The next step is to actually build the applications that are needed. Beware that at this point, you might not actually have control over how many cores are being used. In the folder `Engine/Saved/UnrealBuildTool/` there are two xml files: `BuildConfiguration.xml` and `BuildConfiguration.Schema.xml`.
 
-This is where you can, with the `MaxParallelActions` tag, restrict the amount of concurrent operations taken by UE. This is especially important on login nodes, for example, where you are restricted as a user w.r.t. the amount of cores you can use. This prevents UE from trying to spawn more processes (because logical cores are detectable still) than are allocated to you.
+This is where you can, with the `MaxParallelActions` tag, restrict the amount of concurrent operations taken by UE. This is especially important on login nodes, for example, where you are restricted as a user w.r.t. the amount of cores you can use. This prevents UE from trying to spawn more processes (because logical cores are detectable still) than are allocated to you. There are other options, and for the UE build itself, my setup is:
+
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
+  <BuildConfiguration>
+    <MaxParallelActions>1</MaxParallelActions>
+    <bUseIncrementalLinking>true</bUseIncrementalLinking>
+    <bEnableThreadSanitizer>true</bEnableThreadSanitizer>
+    <bUseUnityBuild>true</bUseUnityBuild>
+    <bDisableDebugInfo>true</bDisableDebugInfo>
+  </BuildConfiguration>
+</Configuration>
+```
+
+Next important issue is the fact that you do **not** put `-jN` after the make command, as UBT will automatically assign processes according to the above mentioned configuration.
+
+After the build has run through, I personally zip the engine into my project folder. You might choose to do differently, or package it in a container. We are aiming at making this project cloud-ready, but focus on HPC machines for the time being.
 
