@@ -14,8 +14,8 @@ It is advisable to build the Unreal Engine, and all subsequent projects, in shar
 
 ## How to build UE
 
-`mkdir /dev/shm/fakename1`
-`cd /dev/shm/fakename1`
+`mkdir /dev/shm/${USER}`
+`cd /dev/shm/${USER}`
 
 Here you might choose to either use ssh or https with a token. This token you can generate in github under **Settings** -> **Developer Settings** -> **Personal Access Tokens**. You don't need to generate a token with any write rights here, just a simple read-only token would suffice.
 
@@ -52,6 +52,8 @@ After the build has run through, I personally zip the engine into my project fol
 ## Build your project
 
 Using the build sanitizer does not work for project builds. Nevertheless, above configuration is still valid. This will package your project into `Saved/StagedBuilds/Linux/` and you will be able to run the projects from a single content file that contains all assets. This is especially important for HPC systems. I still generally advise to develop on windows and build on linux. You can cross-compile, but the general reason why I actively build on the HPC machines is the fact that I might use modules in my packaged game that are important, while also making sure that things like Pixel Streaming operate as expected.
+
+`cd /dev/shm/${USER}/UnrealEngine/Engine/Build/BatchFiles/`
 
 `./RunUAT.sh BuildCookRun -project='/dev/shm/${USER}/project/${PROJECTNAME}.uproject' -platform=Linux -nocompileeditor -clientconfig=Development -build -cook -stage -pak`
 
