@@ -51,6 +51,8 @@ Next important issue is the fact that you do **not** put `-jN` after the make co
 
 After the build has run through, I personally zip the engine into my project folder. You might choose to do differently, or package it in a container. We are aiming at making this project cloud-ready, but focus on HPC machines for the time being.
 
+**Make sure that your build configuration is correct. If it isn't, a yellow warning text will be printed at the start of each build call to UE.**
+
 ## Build your project
 
 Using the build sanitizer does not work for project builds. Nevertheless, above configuration is still valid. This will package your project into `Saved/StagedBuilds/Linux/` and you will be able to run the projects from a single content file that contains all assets. This is especially important for HPC systems. I still generally advise to develop on windows and build on linux. You can cross-compile, but the general reason why I actively build on the HPC machines is the fact that I might use modules in my packaged game that are important, while also making sure that things like Pixel Streaming operate as expected.
