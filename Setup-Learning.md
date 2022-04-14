@@ -1,1 +1,1 @@
-# Setting up the OpenCV training environment
+# Setting up the OpenCV training environment (WIP)
