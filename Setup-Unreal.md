@@ -4,6 +4,12 @@ We are focussing this introduction on the Jülich Supercomputing Cluster JURECA 
 
 Beware that this is necessarily something that you can play around with. When I started building UE on the supercomputer, I cause trouble with the system. This document is there so that others can avoid some pitfalls you might encounter. I highlighted some of this in this years course on Unreal Engine for Science already.
 
+## NuGet package manager
+
+You might encounter TSL certificate errors if you run the `./GenerateProjectFiles.sh` script on a cluster. To avoid this issue, add this statement to the `.bashrc` or the slurm script:
+
+`export SSL_CERT_DIR="/etc/ssl/certs/"`
+
 ## Update on Unreal Engine 5
 
 On our setup, for unknown reasons, the maximum number of file handles as defined in `FUnixPlatformFile` does not suffice on our system and it will run into the `yield` so much that I had no patience to let it run. I set the number to 4000 and the building works. You might not want to change this in certain circumstances, but as I am building in shared memory, the number of file handles there is not really an issue.
