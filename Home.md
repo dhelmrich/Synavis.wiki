@@ -1,4 +1,8 @@
-# Welcome to the UnrealReceiver wiki!
+# Welcome to the WebRTCBridge wiki!
+
+This is a project of the Jülich Supercomputing Centre and Institute of Bio- and Geosciences 3 of the Forschungszentrum Jülich GmbH, the University of Iceland, and the Gauss Centre for Supercomputing.
+
+This project focusses on using Synthetic Data for Machine Learning frameworks and provides the infrastructure to make these processes work.
 
 ## What this pipeline is for
 
