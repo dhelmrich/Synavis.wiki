@@ -67,6 +67,10 @@ Using the build sanitizer does not work for project builds. Nevertheless, above 
 
 `./RunUAT.sh BuildCookRun -project='/dev/shm/${USER}/project/${PROJECTNAME}.uproject' -platform=Linux -nocompileeditor -clientconfig=Development -build -cook -stage -pak`
 
+## Cross Compilation
+
+For many use-cases, particularly when you do not need "peak performance", it might be good to consider using the cross compilation toolchain for unix. This will yield a "unknown unix" build, which also works on the supercomputers I have tested so far (LUMI, JURECA, JUWELS).
+
 
 
 
