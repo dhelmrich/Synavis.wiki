@@ -1,3 +1,16 @@
+# Cross compilation
+
+Cross compilation is a great tool of getting a windows application running on the cluster, as UE will semi-automatically seek out any modules that might be needed.
+
+The important things to consider here:
+
+1. Use Vulkan as a rendering backend on the PC to make sure that your project retains compatability
+2. Make sure that the vulkan libraries can be found (these should be preloaded with the software stage)
+3. Certain modules might hide or alter the environment, which might cause UE to not find a vulkan device
+4. If using custom plugins that might rely on binary third party libraries, use module environments first (through path search)
+
+
+
 # How to setup Unreal Engine on a Compute Cluster
 
 We are focussing this introduction on the Jülich Supercomputing Cluster JURECA or JUWELS, but theoretically this should work on other similarly built supercomputers.
@@ -13,10 +26,6 @@ You might encounter TSL certificate errors if you run the `./GenerateProjectFile
 ## Update on Unreal Engine 5
 
 On our setup, for unknown reasons, the maximum number of file handles as defined in `FUnixPlatformFile` does not suffice on our system and it will run into the `yield` so much that I had no patience to let it run. I set the number to 4000 and the building works. You might not want to change this in certain circumstances, but as I am building in shared memory, the number of file handles there is not really an issue.
-
-## Where to build Unreal Engine
-
-It is advisable to build the Unreal Engine, and all subsequent projects, in shared memory. This is located in `/dev/shm` and it is advisable to first check `df` to make sure that there is enough space in case of building on the login node. Beware that on a login node, you might have restrictions w.r.t. the amount of cores you can use concurrently or w.r.t. open file handles.
 
 ## How to build UE
 
@@ -66,11 +75,5 @@ Using the build sanitizer does not work for project builds. Nevertheless, above 
 `cd /dev/shm/${USER}/UnrealEngine/Engine/Build/BatchFiles/`
 
 `./RunUAT.sh BuildCookRun -project='/dev/shm/${USER}/project/${PROJECTNAME}.uproject' -platform=Linux -nocompileeditor -clientconfig=Development -build -cook -stage -pak`
-
-## Cross Compilation
-
-For many use-cases, particularly when you do not need "peak performance", it might be good to consider using the cross compilation toolchain for unix. This will yield a "unknown unix" build, which also works on the supercomputers I have tested so far (LUMI, JURECA, JUWELS).
-
-
 
 
