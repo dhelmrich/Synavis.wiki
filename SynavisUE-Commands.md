@@ -10,4 +10,17 @@ Make your own unique directory
 7. `import json json.loads("")`
 8. `python run.py`
 
-# Command List
+# JSON Request List
+
+All JSON requests to the SynavisUE instance must contain a `type` key which states the kind of request.
+The system cannot answer requests that do not contain this key.
+
+## Query and Property
+
+The request keys `query` and `parameter` both require the use of `name` as key.
+If the `query` command does not receive a `name` key, it will output all entities within the scene by their top-level unique identifiers (their instance name).
+
+### How to refer to an object
+
+The object will always be referred to by its place in the object hierarchy.
+This means that for a `USceneComponent` called `Light` that is attached to an actor `SunSky`, the reference will be `{"type":"query", "name":"SunSky.Light"}`. Doublecheck that the names are actually how they object is called in the scene, as Unreal tends to give decorations to the instance names, such as `SynavisDrone_C_1`.
