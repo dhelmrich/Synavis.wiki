@@ -18,6 +18,7 @@ You can find information on how this pipeline works here.
 * [Setup Pixelstreaming](Setup-Pixelstreaming)
 * [Setup OpenCV+Horovod+TensorFlow](Setup-Learning)
 * [Import Data into Unreal](data-connection)
+* [SynavisUE Commands](commands)
 
 As of December 2023, we have published our pipeline and its use in in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
 
