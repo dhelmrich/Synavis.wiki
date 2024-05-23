@@ -34,7 +34,7 @@ The prompt `{type:query, object:SunSky.Light}` will result in a list of properti
 {
   "type": "parameter",
   "object": "SunSky.Light",
-  "property": "Intensity"
+  "property": "Intensity",
   "value": 10.0
 }
 ```
@@ -80,3 +80,4 @@ dataconnector.SendJSON(data)
 As a brief note of explanation: the JSON data must not exceed the message size that UE imposes on the messages that are being sent through the data channel.
 This is not uncommon for communication frameworks and even high-throughput communication frameworks _might_ split the transmission of messages.
 Synavis will also print a warning for RTC users about the maximum message length, which must not exceed `65536` characters, as the UE size byte is a `uint16` type entry.
+
