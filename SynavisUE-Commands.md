@@ -34,3 +34,16 @@ The prompt `{type:query, object:SunSky.Light}` will result in a list of properti
   "value": 10.0
 }`
 
+## Continuous query: Tracking
+
+The `track` command is built similarly to the `query` command for a specific property. However, the `track` command will cause Synavis to transmit the requested property at each frame, indicated by the timestamp to be able to match to the RTP packages (which contain the video information).
+
+# Transmitting a Geometry
+
+The geometry transmission might not be totally obvious and thus, this description will first give a general overview.
+In Synavis, there is a function to transmit a geometry, which is called `SendGeometry` available in both C++ and Python.
+Independent of further customization, that function will transmit the geometry given and a new actor will have been placed in the scene the next time the `query` command is called.
+
+It is important to consider the fact that a geometry can be potentially quite large and its transmission might not be immediately possible.
+Synavis will automatically take over the sending of the geometry and briefly replace the callback function of the message channel by an intermittent callback, so do not be surprised if you do not see any messages concerning geometries in your buffer or callback. (This is independent of the experimental feature of multiple callbacks).
+
