@@ -41,6 +41,8 @@ The prompt `{type:query, object:SunSky.Light}` will result in a list of properti
 
 The `track` command is built similarly to the `query` command for a specific property. However, the `track` command will cause Synavis to transmit the requested property at each frame, indicated by the timestamp to be able to match to the RTP packages (which contain the video information).
 
+
+
 # Transmitting a Geometry
 
 The geometry transmission might not be totally obvious and thus, this description will first give a general overview.
@@ -50,3 +52,28 @@ Independent of further customization, that function will transmit the geometry g
 It is important to consider the fact that a geometry can be potentially quite large and its transmission might not be immediately possible.
 Synavis will automatically take over the sending of the geometry and briefly replace the callback function of the message channel by an intermittent callback, so do not be surprised if you do not see any messages concerning geometries in your buffer or callback. (This is independent of the experimental feature of multiple callbacks).
 
+## Direct transmission
+
+Users might choose to directly submit their smaller geometries via the Synavis framework. As a result of the JSON communication nature, you need to _encode_ the data before submission. This includes taking the whole point array (in float points) and creating a _byte representation_ of it.
+You can then submit the _base64_ encoded byte representation with the qualifier `points` within the JSON command.
+This method is more lossless than transmitting an ANSI character representation of the floats (such as 1.3).
+
+To transmit a geometry directly, use the `directbase64` command. An example of its use can be found here:
+
+`
+import base64
+import Synavis as rtc
+import numpy as np
+...
+
+points = points.flatten()
+data = {"type": "directbase64"}
+data["points"] = base64.b64encode(np.array(points).astype("float64")).decode("utf-8")
+data["triangles"] = base64.b64encode(np.array(triangles).astype("int32")).decode("utf-8")
+data["normals"] = base64.b64encode(np.array(normals).astype("float64")).decode("utf-8")
+dataconnector.SendJSON(data)
+`
+
+As a brief note of explanation: the JSON data must not exceed the message size that UE imposes on the messages that are being sent through the data channel.
+This is not uncommon for communication frameworks and even high-throughput communication frameworks _might_ split the transmission of messages.
+Synavis will also print a warning for RTC users about the maximum message length, which must not exceed `65536` characters, as the UE size byte is a `uint16` type entry.
