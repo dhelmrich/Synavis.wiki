@@ -1,5 +1,8 @@
 # Setup for the course
 
+To complete the task of the course, head over to Jupyter JSC and log into a new Jupyter instance on a GPU node.
+This is still possible while the training program is in use - for further use of the Synavis framework, particularly on JSC cluster nodes, feel free to contact me and we can talk about setting something up.
+
 1. `cd $PROJECT`
 2. `source env4syn.sh`
 3. `mkdir TEST234324`
