@@ -30,12 +30,14 @@ This means that for a `USceneComponent` called `Light` that is attached to an ac
 
 The prompt `{type:query, object:SunSky.Light}` will result in a list of properties in the format `name:type` which can be set using `type:parameter,property:name` using the name of the property with the full identifier at the start:
 
-`{
+```json
+{
   "type": "parameter",
   "object": "SunSky.Light",
   "property": "Intensity"
   "value": 10.0
-}`
+}
+```
 
 ## Continuous query: Tracking
 
@@ -60,7 +62,7 @@ This method is more lossless than transmitting an ANSI character representation 
 
 To transmit a geometry directly, use the `directbase64` command. An example of its use can be found here:
 
-```
+```python
 import base64
 import Synavis as rtc
 import numpy as np
