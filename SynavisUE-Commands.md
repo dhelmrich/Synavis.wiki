@@ -24,3 +24,5 @@ If the `query` command does not receive a `name` key, it will output all entitie
 
 The object will always be referred to by its place in the object hierarchy.
 This means that for a `USceneComponent` called `Light` that is attached to an actor `SunSky`, the reference will be `{"type":"query", "name":"SunSky.Light"}`. Doublecheck that the names are actually how they object is called in the scene, as Unreal tends to give decorations to the instance names, such as `SynavisDrone_C_1`.
+
+The prompt `{type:query, name:SunSky.Light}` will result in a list of properties in the format `name:type` which can be set using `type:parameter` using the name of the property with the full identifier at the start.
