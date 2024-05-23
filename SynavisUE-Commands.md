@@ -60,10 +60,11 @@ This method is more lossless than transmitting an ANSI character representation 
 
 To transmit a geometry directly, use the `directbase64` command. An example of its use can be found here:
 
-`
+```
 import base64
 import Synavis as rtc
 import numpy as np
+
 ...
 
 points = points.flatten()
@@ -72,7 +73,7 @@ data["points"] = base64.b64encode(np.array(points).astype("float64")).decode("ut
 data["triangles"] = base64.b64encode(np.array(triangles).astype("int32")).decode("utf-8")
 data["normals"] = base64.b64encode(np.array(normals).astype("float64")).decode("utf-8")
 dataconnector.SendJSON(data)
-`
+```
 
 As a brief note of explanation: the JSON data must not exceed the message size that UE imposes on the messages that are being sent through the data channel.
 This is not uncommon for communication frameworks and even high-throughput communication frameworks _might_ split the transmission of messages.
