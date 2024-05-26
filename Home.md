@@ -20,7 +20,10 @@ You can find information on how this pipeline works here.
 * [Import Data into Unreal](data-connection)
 * [SynavisUE Commands](SynavisUE-Commands)
 
-As of December 2023, we have published our pipeline and its use in in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
+## Work in literature
+
+in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
+Nordic e-Infrastructure Collaboration: https://doi.org/10.34734/FZJ-2024-03386
 
 
 
