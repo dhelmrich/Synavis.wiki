@@ -53,10 +53,10 @@ An example of this is
 
 ```json
 {
-  type: schedule,
-  command: {type: query, object: SynavisDrone, property: Position},
-  time: 0.0,
-  repeat: 1.0
+  "type": "schedule",
+  "command": {"type": "query", "object": "SynavisDrone", "property": "Position"},
+  "time": 0.0,
+  "repeat": 1.0
 }
 ```
 
