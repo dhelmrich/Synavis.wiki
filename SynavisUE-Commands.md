@@ -43,7 +43,26 @@ The prompt `{type:query, object:SunSky.Light}` will result in a list of properti
 
 The `track` command is built similarly to the `query` command for a specific property. However, the `track` command will cause Synavis to transmit the requested property at each frame, indicated by the timestamp to be able to match to the RTP packages (which contain the video information).
 
+## Continuous query: Scheduling
 
+In addition to the tracking command, there is futhermore the option to `schedule` a command for the execution on a regular or one-time delayed basis.
+
+To do this, the command is called `schedule` and the nested JSON command in `command` is being saved for later execution.
+
+An example of this is
+
+```json
+{
+  type: schedule,
+  command: {type: query, object: SynavisDrone, property: Position},
+  time: 0.0,
+  repeat: 1.0
+}
+```
+
+The above command will save a prompt for the drone's position, starting immediately and repeating every 1 second.
+Default values for time and repeat are 0 seconds and no repeat respectively.
+To remove the repetition from the schedule, just omit the parameter.
 
 # Transmitting a Geometry
 
@@ -80,4 +99,5 @@ dataconnector.SendJSON(data)
 As a brief note of explanation: the JSON data must not exceed the message size that UE imposes on the messages that are being sent through the data channel.
 This is not uncommon for communication frameworks and even high-throughput communication frameworks _might_ split the transmission of messages.
 Synavis will also print a warning for RTC users about the maximum message length, which must not exceed `65536` characters, as the UE size byte is a `uint16` type entry.
+
 
