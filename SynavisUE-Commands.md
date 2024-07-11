@@ -132,4 +132,12 @@ As a brief note of explanation: the JSON data must not exceed the message size t
 This is not uncommon for communication frameworks and even high-throughput communication frameworks _might_ split the transmission of messages.
 Synavis will also print a warning for RTC users about the maximum message length, which must not exceed `65536` characters, as the UE size byte is a `uint16` type entry.
 
+# Materials
+
+A material is the shader defining the bi-directional radiative transfer function. In UE, these are surface shaders with a whole host of different properties that there is no space here to explain. However, focussing on the `StandardMaterial` there are some important commands and concepts for Synavis.
+
+The first concept that requires understanding is the `UDynamicMaterialInstance`, an object that holds a runtime version of a material, storing properties to be changed at runtime. These properties need to be registered within UE already, making the logic of the material shader somewhat dependend on the layout in the material editor.
+
+
+
 
