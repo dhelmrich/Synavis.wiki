@@ -62,7 +62,7 @@ This is where you can, with the `MaxParallelActions` tag, restrict the amount of
 </Configuration>
 ```
 
-(The UE build on `/dev/shm` is possible on the login node, when you restrict the parallel actions. UBT is not very capable of recognizing how many cores it should use and might stall when trying to access more resources than is permitted. You can omit the `MaxParallelActions` entry of needed.
+(The UE build on `/dev/shm` is possible on the login node, when you restrict the parallel actions. UBT is not very capable of recognizing how many cores it should use and might stall when trying to access more resources than is permitted. You can omit the `MaxParallelActions` entry of needed.)
 
 Next important issue is the fact that you do **not** put `-jN` after the make command, as UBT will automatically assign processes according to the above mentioned configuration.
 
