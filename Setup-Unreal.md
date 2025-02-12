@@ -78,4 +78,10 @@ Using the build sanitizer does not work for project builds. Nevertheless, above 
 
 `./RunUAT.sh BuildCookRun -project='/dev/shm/${USER}/project/${PROJECTNAME}.uproject' -platform=Linux -nocompileeditor -clientconfig=Development -build -cook -stage -pak`
 
+# Synavis cluster environment
+
+You need the `nv-codec-headers` in the `$PATH` variable when using H264/H265 codec for encoding. Otherwise VP9 should run out of the box.
+
+The Vulkan libraries must run on the cluster for UE to properly run with all modules.
+
 
