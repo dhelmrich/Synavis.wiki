@@ -27,6 +27,12 @@ Youtube only: Baker, Dirk Norbert, Visualizing Data on Simulation Geometry throu
 
 ## More information
 
+### GitHub Repositories
+
+Synavis [https://github.com/dhelmrich/Synavis](https://github.com/dhelmrich/Synavis) - A C++ WebRTC Bridge specifically designed to couple a training framework to UE. Python-based couplings are available and preferred for many frameworks, as they work best with other libraries such as CPlantBox.
+
+VRoot [https://github.com/dhelmrich/VRoot](https://github.com/dhelmrich/VRoot) - A Virtual Reality root data extraction tool, a UE project that contains both the front-end VR application and the data analysis server.
+
 ### Online available contributions
 
 **Note: I changed my name from Dirk Norbert Helmrich to Dirk Norbert Baker during my PhD.**
