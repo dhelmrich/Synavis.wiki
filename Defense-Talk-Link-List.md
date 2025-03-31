@@ -6,7 +6,7 @@ Baker et al., A scalable pipeline to create synthetic datasets from functional�
 
 Baker et al. "VRoot: An XR-Based Application for Manual Root System Architecture Reconstruction." bioRxiv (2024). 2024. [10.1101/2024.06.13.598253](https://doi.org/10.1101/2024.06.13.598253)
 
-Baker et al. "Adapting Agricultural Virtual Environments in Game Engines to Improve HPC Accessibility" 6th Nordic e-Infrastructure Collaboration Conference, NeIC 2024, Tallinn, Estonia, May 27–29, 2024, Proceedings to be published, preprint available at the University: [20.500.11815/4936](https://opinvisindi.is/handle/20.500.11815/4936).
+Baker et al. "Adapting Agricultural Virtual Environments in Game Engines to Improve HPC Accessibility" 6th Nordic e-Infrastructure Collaboration Conference, NeIC 2024, Tallinn, Estonia, May 27–29, 2024, Communications in Computer and Information Science, vol 2398. Springer: [10.1007/978-3-031-86240-3_11](https://doi.org/10.1007/978-3-031-86240-3_11).
 
 Baker et al. "Virtual World Coupling with Photosynthesis Evaluation for Synthetic Data Production" submitted -- preprint available at: [10.1101/2025.02.06.633870](https://doi.org/10.1101/2025.02.06.633870)
 
