@@ -22,10 +22,10 @@ You can find information on how this pipeline works here.
 
 ## Work in literature
 
-in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
+Synavis inaugural description --> in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
 
-Nordic e-Infrastructure Collaboration: https://doi.org/10.34734/FZJ-2024-03386
+Synavis HPC Use-Cases and infrastructural considerations --> Nordic e-Infrastructure Collaboration: https://link.springer.com/chapter/10.1007/978-3-031-86240-3_11
 
-
+Newest Preprint using Photosynthesis simulation in-the-loop: https://www.biorxiv.org/content/10.1101/2025.02.06.633870v1.full
 
 [Encapsulated WebRTC](webrtcbridge)
