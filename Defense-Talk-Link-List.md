@@ -4,7 +4,7 @@
 
 Baker et al., A scalable pipeline to create synthetic datasets from functional–structural plant models for deep learning, in silico Plants, Volume 6, Issue 1, 2024, diad022, [10.1093/insilicoplants/diad022](https://doi.org/10.1093/insilicoplants/diad022)
 
-Baker et al. "VRoot: An XR-Based Application for Manual Root System Architecture Reconstruction." bioRxiv (2024). 2024. [10.1101/2024.06.13.598253](https://doi.org/10.1101/2024.06.13.598253)
+Baker et al. "VRoot: A VR-Based Application for Manual Root System Architecture Reconstruction." Plant Phenomics, 2025, ISSN 2643-6515, [10.1016/j.plaphe.2025.100013](https://doi.org/10.1016/j.plaphe.2025.100013)
 
 Baker et al. "Adapting Agricultural Virtual Environments in Game Engines to Improve HPC Accessibility" 6th Nordic e-Infrastructure Collaboration Conference, NeIC 2024, Tallinn, Estonia, May 27–29, 2024, Communications in Computer and Information Science, vol 2398. Springer: [10.1007/978-3-031-86240-3_11](https://doi.org/10.1007/978-3-031-86240-3_11).
 
