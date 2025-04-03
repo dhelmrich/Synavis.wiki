@@ -1,5 +1,7 @@
 # Links to all Thesis-Related info
 
+If you are reading this page then you have either found it on your own, or your arrived here through my defense talk. If the latter is true, thank you for attending! Here is a list of helpful resources to find all information that was published about my thesis work, and related to it.
+
 ## Papers
 
 Baker et al., A scalable pipeline to create synthetic datasets from functional–structural plant models for deep learning, in silico Plants, Volume 6, Issue 1, 2024, diad022, [10.1093/insilicoplants/diad022](https://doi.org/10.1093/insilicoplants/diad022)
