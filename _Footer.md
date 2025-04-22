@@ -1,4 +1,4 @@
 
 ***
 
-I would like to acknowledge funding provided by the German government to the Gauss Centre for Supercomputing via the InHPC-DE project (01—H17001).
+This project was developed as part of my PhD thesis at the University of Iceland, School of Engineering and Natural Sciences. It was developed in collaboration with plant scientists and modellers at Forschungszentrum Jülich GmbH (Jülich Research Centre).
