@@ -15,7 +15,7 @@ The important things to consider here:
 
 We are focussing this introduction on the Jülich Supercomputing Cluster JURECA or JUWELS, but theoretically this should work on other similarly built supercomputers.
 
-Beware that this is necessarily something that you can play around with. When I started building UE on the supercomputer, I cause trouble with the system. This document is there so that others can avoid some pitfalls you might encounter. I highlighted some of this in this years course on Unreal Engine for Science already.
+Beware that this is necessarily something that you have to play around with. When I started building UE on the supercomputer, I cause trouble with the system. This document is there so that others can avoid some pitfalls you might encounter. I highlighted some of this in this years course on Unreal Engine for Science already.
 
 ## NuGet package manager
 
