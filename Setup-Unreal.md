@@ -82,6 +82,6 @@ Using the build sanitizer does not work for project builds. Nevertheless, above 
 
 You need the `nv-codec-headers` in the `$PATH` variable when using H264/H265 codec for encoding. Otherwise VP9 should run out of the box.
 
-The Vulkan libraries must run on the cluster for UE to properly run with all modules.
+The Vulkan libraries must run on the cluster for UE to properly run with all modules. Vulkan-SDK can be provided separately, though the base driver should be accessible through the GPU driver.
 
 
