@@ -48,3 +48,17 @@ T. Selzner, J. Horn, M. Landl, A. Pohlmeier, **D. N. Helmrich**, K. Huber, J. Va
 F. M. Bauer, **D. N. Baker**, M. Giraud, J. C. Baca Cabrera, J. Vanderborght, G. Lobet, and A. Schnepf. “Root system architecture reorganization under decreasing soil phosphorus lowers root system conductance of Zea mays.” In: Annals of Botany (Nov. 2024), mcae198. ISSN: 0305-7364 DOI: [10.1093/aob/mcae198](https://doi.org/10.1093/aob/mcae198).
 
 **D. N. Baker**, T. Selzner, J. H. Göbbert, H. Scharr, M. Riedel, E. Þ. Hvannberg, A. Schnepf, and D. Zielasko. “Hands-On Plant Root System Reconstruction in Virtual Reality.” In: Proceedings of the 30th ACM Symposium on Virtual Reality Software and Technology. VRST ’24. Trier, Germany: Association for Computing Machinery, 2024. ISBN: 9798400705359 DOI: [10.1145/3641825.3689494](https://doi.org/10.1145/3641825.3689494).
+
+## Literature Cited
+
+Elizabeth Bondi et al,  AirSim-W: A Simulation Environment for Wildlife Conservation with UAVs, In Proceedings of the 2018 ACM SIGCAS Conference on Computing and Sustainable Societies (COMPASS '18), Association for Computing Machinery, New York, NY, USA, Article 40, 1–12. [https://doi.org/10.1145/3209811.3209880](https://doi.org/10.1145/3209811.3209880)
+
+* An excellent paper on the generation of environment simulation, using Unreal Engine, including a full-scale African savanna with an extension of UE to accommodate radiowave data.
+
+Nguyen, T.H. et al. Multi-year aboveground data of minirhizotron facilities in Selhausen. Sci Data 11, 674 (2024). [https://doi.org/10.1038/s41597-024-03535-2](https://doi.org/10.1038/s41597-024-03535-2)
+
+* A paper on the very impressive facilities in Selhausen, an experimental site of the Institute of Bio- and Geosciences 3: Agrosphere.
+
+Mona Giraud et al., CPlantBox: a fully coupled modelling platform for the water and carbon fluxes in the soil–plant–atmosphere continuum, in silico Plants, Volume 5, Issue 2, 2023, diad009, https://doi.org/10.1093/insilicoplants/diad009
+
+* An impressive step towards full coupling of different systems of the FSPM CPlantBox I also contributed to, including a full mathematical description of the processes of the coupling that was developed --> This is especially important as without the full description, one seldomly gets a feeling for how well-posed the whole setup is.
