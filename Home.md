@@ -28,6 +28,18 @@ An open port and the ability to listen on ports on a system is needed to run the
 
 In general, a discrete GPU is preferred, and if certain vendor-specific components are to be used, the corresponding GPU is necessary. This includes raytracing (which might require an RTX GPU) or less specific but instrumental chips such as encoding/decoding if H264 or H265 are to be used for the video stream.
 
+### Structure of the Repo
+
+This repository currently contains both the Synavis framework as well as the SynavisUE plugin. It aims to provide a central focus and discussion point for both software.
+
+The Synavis framework is the piece of code that orchestrates the data streams between Python and the SynavisUE plugin. The SynavisUE plugin is the piece of code that takes control of the Unreal Engine application during runtime.
+
+### Building
+
+**You do not need to do extra steps for the building of the SynavisUE plugin. Simply copy the folder into the `Plugins/` folder of your project.**
+
+The Synavis framework requires CMake and a modern C++ compiler. It will try to seek out present installations of pybind11 and pybind-json, as well as the optional additional library FFmpeg when built for decoding. The easiest way of setting up the environment is either by using
+
 ## Work in literature
 
 Synavis inaugural description --> in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
