@@ -20,6 +20,14 @@ You can find information on how this pipeline works here.
 * [Import Data into Unreal](data-connection)
 * [SynavisUE Commands](SynavisUE-Commands)
 
+## Getting Started
+
+### System requirements
+
+An open port and the ability to listen on ports on a system is needed to run the Synavis framework. On most HPC systems, this will be permitted, and within high-throughput networks, port binding might not even be restricted.
+
+In general, a discrete GPU is preferred, and if certain vendor-specific components are to be used, the corresponding GPU is necessary. This includes raytracing (which might require an RTX GPU) or less specific but instrumental chips such as encoding/decoding if H264 or H265 are to be used for the video stream.
+
 ## Work in literature
 
 Synavis inaugural description --> in silico Plants: https://doi.org/10.1093/insilicoplants/diad022
