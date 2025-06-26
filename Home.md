@@ -38,7 +38,11 @@ The Synavis framework is the piece of code that orchestrates the data streams be
 
 **You do not need to do extra steps for the building of the SynavisUE plugin. Simply copy the folder into the `Plugins/` folder of your project.**
 
-The Synavis framework requires CMake and a modern C++ compiler. It will try to seek out present installations of pybind11 and pybind-json, as well as the optional additional library FFmpeg when built for decoding. The easiest way of setting up the environment is either by using
+The Synavis framework requires CMake and a modern C++ compiler. It will try to seek out present installations of pybind11 and pybind-json, as well as the optional additional library FFmpeg when built for decoding. The easiest way of setting up the environment is either by using a `venv` or through the addition of a `mamba` environment.
+
+Here, you can then create a build folder using cmake with `cmake -H. -Bbuild` and build with `cmake --build build --config Release -j N` with your number of concurrent build operations $N$.
+
+[CPlantBox](https://github.com/Plant-Root-Soil-Interactions-Modelling/CPlantBox) needs to be built as well if the coupling workflows are to be replicated.
 
 ## Work in literature
 
