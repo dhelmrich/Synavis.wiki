@@ -1,10 +1,14 @@
 # Welcome to the Synavis wiki!
 
-This is a project of the Jülich Supercomputing Centre and Institute of Bio- and Geosciences 3 of the Forschungszentrum Jülich GmbH, the University of Iceland, and the Gauss Centre for Supercomputing.
+This project has been my PhD project and is now migrating from a) being a PhD project to a longer term project that ultimately will need more general support and b) from PixelStreaming1 to a different system.
 
 This project focuses on using Synthetic Data for Machine Learning frameworks and provides the infrastructure to make these processes work.
 
 Introduction video: https://www.youtube.com/watch?v=H9cw_aE-l3A
+
+## Migration in process!
+
+[Migration](Migration): There will be a living document of the up-to-date considerations, but for broader information, please check out my [news](https://www.dirkbaker.eu/#news) posts and specifically the [recent highlight](https://www.dirkbaker.eu/#20251005-migration) about it.
 
 ## What this pipeline is for
 
