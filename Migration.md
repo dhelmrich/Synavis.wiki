@@ -1,4 +1,17 @@
 # Migration from PixelStreaming1 to newer systems
 
-1. PixelStreaming2 or WebRTC
-2. WebRTC from Epic or libdatachannel
+PixelStreaming1 has outlived itself and Epic has since moved the bulk of the work to PixelStreaming2. What this means for us is that either we need to migrate, or move to a lower standard.
+
+## The issue with PixelStreaming
+
+PixelStreaming, as an addon, is fundamentally linked to being able to view the rendering as a user. This means that there are many wrappers around user interaction, and more complicated user interaction at that. Particularly from the primary viewpoint of Synavis, this is not necessarily helpful.
+
+That being said, Synavis as a bridge has also benefits for the coupling of user-focused systems, such as a cluster rendering to the desktop via headnodes or the cloud. This is not being removed, just the "SynavisUE" plugin is being revamped.
+
+## What the implementation will look like
+
+I am building the SynavisUE plugin now directly on top of PixelStreaming. This means that in the beginning, the integration into the editor will look a little more awkward before I am able to replicate the elements of the Editor UI that PixelStreaming brings with it. However, this will also greatly alleviate some issues we keep seeing surrounding simulation data transfer.
+
+The standard will be VP9. All hardware-encoded media streams are fundamentally limited by both the availability of encoding chips and the amount of total encoding sessions. Up until recently, the GPU vendors partially restricted the encoding sessions to one (for no real reason).
+
+Rendering -> 2D Render Target -> GPU Conversion into 4:2:0 YUV colour space -> Transfer to CPU via Readback or Buffer Conversion -> Send frame
