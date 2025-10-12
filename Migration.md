@@ -15,3 +15,7 @@ I am building the SynavisUE plugin now directly on top of PixelStreaming. This m
 The standard will be VP9. All hardware-encoded media streams are fundamentally limited by both the availability of encoding chips and the amount of total encoding sessions. Up until recently, the GPU vendors partially restricted the encoding sessions to one (for no real reason).
 
 Rendering -> 2D Render Target -> GPU Conversion into 4:2:0 YUV colour space -> Transfer to CPU via Readback or Buffer Conversion -> Send frame
+
+## Interested in helping?
+
+Write issues here, [reach out to me](https://www.dirkbaker.eu/), or just get started if you feel extremely confident.
