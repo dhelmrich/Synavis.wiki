@@ -16,6 +16,12 @@ The standard will be VP9. All hardware-encoded media streams are fundamentally l
 
 Rendering -> 2D Render Target -> GPU Conversion into 4:2:0 YUV colour space -> Transfer to CPU via Readback or Buffer Conversion -> Send frame
 
+## pip wheel and building of the Plugin
+
+The Synavis cmake project on Windows will now populate the plugin SynavisBackend with the required libraries which are also included in the plugin via the build code (build.cs).
+
+The project will now also generate a pip wheel on demand. This is in-progress and not as autonomous as I would like it to be, but it will be the vehicle for distributing the Synavis framework from now on.
+
 ## Interested in helping?
 
 Write issues here, [reach out to me](https://www.dirkbaker.eu/), or just get started if you feel extremely confident.
