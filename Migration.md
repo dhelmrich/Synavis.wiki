@@ -22,6 +22,13 @@ The Synavis cmake project on Windows will now populate the plugin SynavisBackend
 
 The project will now also generate a pip wheel on demand. This is in-progress and not as autonomous as I would like it to be, but it will be the vehicle for distributing the Synavis framework from now on.
 
+## LibDataChannel implementation
+
+<img alt="f__Work_SynavisUEBlank_Plugins_SynavisBackend_scheme" style="width:50%" src="https://github.com/user-attachments/assets/7d894f1d-9fb5-4797-8b70-224716158346" />
+
+The main background for the migration is also alleviating some issues surrounding the connection setup. UE demanded a very spcific order of events in PX1, which is likely not the case anymore in PX2. Nonetheless, it is more expedient to establish a custom setup as we can move towards other means of communication, such as redefining what the command map looks like which is transmitted in the beginning. We are also able to now establish direct binary data communication mechanisms which were restricted to interaction events in PX.
+
+
 ## Interested in helping?
 
 Write issues here, [reach out to me](https://www.dirkbaker.eu/), or just get started if you feel extremely confident.
