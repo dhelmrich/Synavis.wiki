@@ -28,6 +28,9 @@ The project will now also generate a pip wheel on demand. This is in-progress an
 
 The main background for the migration is also alleviating some issues surrounding the connection setup. UE demanded a very spcific order of events in PX1, which is likely not the case anymore in PX2. Nonetheless, it is more expedient to establish a custom setup as we can move towards other means of communication, such as redefining what the command map looks like which is transmitted in the beginning. We are also able to now establish direct binary data communication mechanisms which were restricted to interaction events in PX.
 
+## 2025-12-31: VP9 Encoding/Decoding
+
+We are aiming for quality-preserving video formats. The synthetic data streaming, in my experience, does not really rest on latency, as there are other tricks that can be employed in AI training, including playing with what "time" it is. The AI only sees virtual time anyways, and it is better to keep producing high-quality transmitted images to perserve data labels.
 
 ## Interested in helping?
 
