@@ -32,6 +32,8 @@ The main background for the migration is also alleviating some issues surroundin
 
 We are aiming for quality-preserving video formats. The synthetic data streaming, in my experience, does not really rest on latency, as there are other tricks that can be employed in AI training, including playing with what "time" it is. The AI only sees virtual time anyways, and it is better to keep producing high-quality transmitted images to perserve data labels.
 
+Method for the setup will be mainly focused on how to setup sources and sinks of information. The setup of the communication cannot be fully without user involvement, but we can make it a little easier. Of course, having my own WebRTC-based framework included with the Synavis framework has always yielded some learning curve for users, but the new updates will make it a lot easier.
+
 ## Interested in helping?
 
 Write issues here, [reach out to me](https://www.dirkbaker.eu/), or just get started if you feel extremely confident.
