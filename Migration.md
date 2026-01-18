@@ -34,6 +34,18 @@ We are aiming for quality-preserving video formats. The synthetic data streaming
 
 Method for the setup will be mainly focused on how to setup sources and sinks of information. The setup of the communication cannot be fully without user involvement, but we can make it a little easier. Of course, having my own WebRTC-based framework included with the Synavis framework has always yielded some learning curve for users, but the new updates will make it a lot easier.
 
+## 2026-01-18: WebRTC Setup
+
+Generally the port is succeeding as we have established most of the base communication features of Synavis again. The remaining issue is the renegotiation or continuous negotiation required to establish video streams. As it stands, `SynavisDrone` will create two streams, one for the Information camera and one for the scene camera.
+
+The base setup of the approach is as follows: 
+
+![Connection Setup](https://github.com/user-attachments/assets/f43b27eb-0cc6-4ba2-9395-3049d26da6a1)
+
+This also means that we conceivably have a multi-step approach to the connection. Particularly it is relevant as we are communicating via multiple approaches, as e.g. the Signalling Server that is part of Synavis will take care of some of the matchmaking one would expect in a higher scalable setting (though it has only a very basic approach to this).
+
+Currently I am experiencing issues regarding renegotiation, particularly the fact that a seemingly well-posed answer SDP is being rejected by SynavisUE. There are a few ways I have attempted to fix the issue, but so far I have not had luck yet. However, once this is concluded and appropriate systems are in place for dynamic negotiation and re-negotiation, we have jumped ahead by multiple features, leading to us being able to showcase a much more complex demonstration than we have showcased before.
+
 ## Interested in helping?
 
 Write issues here, [reach out to me](https://www.dirkbaker.eu/), or just get started if you feel extremely confident.
